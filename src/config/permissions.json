@@ -1,0 +1,26 @@
+{
+  "user": {
+    "createPost": true,
+    "deletePost": false,
+    "likePost": true,
+    "commentPost": true,
+    "account": true,
+    "bazar": false
+  },
+  "academia": {
+    "ads": false,
+    "security": false,
+    "helpandsupport": false,
+    "inventory": false,
+    "report": false,
+    "order": false,
+    "manage": true,
+    "manageStore": false,
+    "reviews": false,
+    "billing": true,
+    "posts": true,
+    "account": true,
+    "instituteProfile": true,
+    "teamsupport": true
+  }
+}
